@@ -1,261 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
 <meta charset="UTF-8">
-<title>Hospiscare Choir | Christmas</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
+<title>Hospiscare Choir | Christmas</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-
 <style>
-
-/* =========================
-   CHRISTMAS COLOURS
-========================= */
-
-:root {
-  --christmas-red: #A51C30;
-  --christmas-green: #176B45;
-  --christmas-gold: #F5D77A;
-  --christmas-cream: #FFF8E8;
-}
-
-/* =========================
-   MAIN WEBSITE
-========================= */
-
-body {
-  margin: 0;
-  padding: 0;
-  background: var(--christmas-red);
-  font-family: 'Montserrat', sans-serif;
-  color: var(--christmas-cream);
-  text-align: center;
-  line-height: 1.6;
-  overflow-x: hidden;
-}
-
-.container {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 5rem 1.5rem 3rem;
-  position: relative;
-  z-index: 2;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-.logo {
-  width: 220px;
-  margin-bottom: 1.5rem;
-}
-
-.updatedfun,
-.wordmindmap,
-.donation {
-  width: 100%;
-  max-width: 800px;
-  margin: 2rem auto;
-  border-radius: 10px;
-}
-
-.cheque {
-  width: 100%;
-  max-width: 600px;
-  margin: 2rem auto;
-  border-radius: 10px;
-}
-
-/* =========================
-   HEADINGS
-========================= */
-
-h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: 3rem;
-  margin: 0;
-  color: var(--christmas-gold);
-  text-shadow: 2px 2px 4px rgba(0,0,0,0.25);
-}
-
-h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 2rem;
-  margin-top: 0.5rem;
-  margin-bottom: 1rem;
-  color: white;
-}
-
-.tagline {
-  font-weight: 600;
-  font-size: 1.3rem;
-  margin-bottom: 2rem;
-  color: var(--christmas-gold);
-}
-
-p {
-  font-size: 1.05rem;
-  margin-bottom: 1.2rem;
-}
-
-/* =========================
-   CHRISTMAS GREETING
-========================= */
-
-.christmas-greeting {
-  background: rgba(255,255,255,0.12);
-  border: 2px solid var(--christmas-gold);
-  border-radius: 15px;
-  padding: 1.2rem;
-  margin: 2rem auto;
-  box-shadow: 0 0 20px rgba(245,215,122,0.15);
-}
-
-.christmas-greeting h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.8rem;
-  color: var(--christmas-gold);
-  margin: 0;
-}
-
-.christmas-greeting p {
-  margin: 0.5rem 0 0;
-}
-
-/* =========================
-   FESTIVE CONTACT BOX
-========================= */
-
-.contact-box {
-  background: var(--christmas-cream);
-  color: #222;
-  padding: 1.5rem;
-  border-radius: 15px;
-  margin-top: 2.5rem;
-  border: 5px solid var(--christmas-green);
-  box-shadow: 0 0 20px rgba(0,0,0,0.2);
-}
-
-.contact-box h3 {
-  font-family: 'Playfair Display', serif;
-  margin-top: 0;
-  font-size: 1.8rem;
-  color: var(--christmas-green);
-}
-
-.contact-box a {
-  color: #8B1728;
-  font-weight: 600;
-  overflow-wrap: anywhere;
-}
-
-/* =========================
-   CHRISTMAS FAIRY LIGHTS
-========================= */
-
-.lights {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  display: flex;
-  justify-content: space-around;
-  padding: 10px 0;
-  border-top: 3px solid #14532D;
-  z-index: 10;
-  pointer-events: none;
-}
-
-.light {
-  width: 13px;
-  height: 22px;
-  border-radius: 50%;
-  background: gold;
-  box-shadow: 0 0 12px gold;
-  animation: twinkle 2s infinite alternate;
-}
-
-.light:nth-child(4n+1) {
-  background: #FFD700;
-  box-shadow: 0 0 15px #FFD700;
-}
-
-.light:nth-child(4n+2) {
-  background: #00FF88;
-  box-shadow: 0 0 15px #00FF88;
-  animation-delay: 0.5s;
-}
-
-.light:nth-child(4n+3) {
-  background: #FF6666;
-  box-shadow: 0 0 15px #FF6666;
-  animation-delay: 1s;
-}
-
-.light:nth-child(4n+4) {
-  background: #FFFFFF;
-  box-shadow: 0 0 15px #FFFFFF;
-  animation-delay: 1.5s;
-}
-
-@keyframes twinkle {
-  from {
-    opacity: 0.5;
-    transform: scale(0.85);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1.1);
+:root { --red:#A51C30; --green:#176B45; --gold:#F5D77A; --cream:#FFF8E8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--red); color:var(--cream); font-family:'Montserrat',sans-serif; text-align:center; line-height:1.6; overflow-x:hidden; }
+.container { max-width:800px; margin:auto; padding:5rem 1.5rem 3rem; position:relative; z-index:2; }
+img { max-width:100%; height:auto; }
+.logo { width:220px; margin-bottom:1.5rem; }
+.updatedfun,.wordmindmap,.donation { width:100%; max-width:800px; margin:2rem auto; border-radius:10px; }
+.cheque { width:100%; max-width:600px; margin:2rem auto; border-radius:10px; }
+h1,h2,h3 { font-family:'Playfair Display',serif; }
+h1 { font-size:3rem; margin:0; color:var(--gold); text-shadow:2px 2px 4px #0005; }
+h2 { font-size:2rem; margin:.5rem 0 1rem; color:#fff; }
+.tagline { font-weight:600; font-size:1.3rem; margin-bottom:2rem; color:var(--gold); }
+p { font-size:1.05rem; margin-bottom:1.2rem; }
+.christmas-greeting { background:#ffffff1f; border:2px solid var(--gold); border-radius:15px; padding:1.2rem; margin:2rem auto; box-shadow:0 0 20px #f5d77a26; }
+.christmas-greeting h3 { font-size:1.8rem; color:var(--gold); margin:0; }
+.christmas-greeting p { margin:.5rem 0 0; }
+.contact-box { background:var(--cream); color:#222; padding:1.5rem; border-radius:15px; margin-top:2.5rem; border:5px solid var(--green); box-shadow:0 0 20px #0003; }
+.contact-box h3 { margin-top:0; font-size:1.8rem; color:var(--green); }
+.contact-box a { color:#8B1728; font-weight:600; overflow-wrap:anywhere; }
+.lights { position:absolute; top:0; left:0; width:100%; display:flex; justify-content:space-around; padding:10px 0; border-top:3px solid #14532D; z-index:10; pointer-events:none; }
+.light { width:13px; height:22px; border-radius:50%; background:gold; box-shadow:0 0 12px gold; animation:twinkle 2s infinite alternate; }
+.light:nth-child(4n+1) { background:#FFD700; box-shadow:0 0 15px #FFD700; }
+.light:nth-child(4n+2) { background:#00FF88; box-shadow:0 0 15px #00FF88; animation-delay:.5s; }
+.light:nth-child(4n+3) { background:#FF6666; box-shadow:0 0 15px #FF6666; animation-delay:1s; }
+.light:nth-child(4n+4) { background:#fff; box-shadow:0 0 15px #fff; animation-delay:1.5s; }
+@keyframes twinkle { from { opacity:.5; transform:scale(.85); } to { opacity:1; transform:scale(1.1); } }
+.snowflakes { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:5; }
+.snowflake { position:absolute; top:0; color:white; opacity:.75; font-size:18px; animation:snowfall linear infinite; }
+@keyframes snowfall { from { transform:translate3d(0,-10vh,0); } to { transform:translate3d(30px,110vh,0); } }
+@media(max-width:600px) { h1 { font-size:2.5rem; } h2 { font-size:1.6rem; } .container { padding:5rem 1rem 2rem; } .christmas-greeting h3 { font-size:1.5rem; } .light { width:9px; height:16px; } }
+@media(prefers-reduced-motion:reduce) { .light,.snowflake { animation:none; } .snowflakes { display:none; } }
+</style>
+</head>
+<body>
+<div class="lights" aria-hidden="true">
+<span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span>
+<span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span>
+<span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span>
+<span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span>
+</div>
+<div class="snowflakes" id="snowflakes" aria-hidden="true"></div>
+<main class="container">
+<img src="images/CleanerLogo.png" alt="Hospiscare Choir Logo" class="logo">
+<h1>🎄 Hospiscare 🎄</h1>
+<h1>Choir</h1>
+<h2>Welcomes you</h2>
+<div class="tagline">Singing to support Hospiscare</div>
+<section class="christmas-greeting">
+<h3>✨ Merry Christmas! ✨</h3>
+<p>Wishing all our members, supporters and friends a wonderful Christmas and a Happy New Year!</p>
+<p>🎶 🎄 🎶</p>
+</section>
+<p>Hospiscare Choir is an independent charity choir which was set up in 2015 for staff, volunteers and friends of Hospiscare to enjoy the many benefits of singing while supporting the amazing work of a local charity close to their hearts.</p>
+<img src="images/UpdatedFun.jpeg" alt="Choir Having Fun" class="updatedfun">
+<p>The choir sings a range of popular songs arranged by local Choir Master and composer Matt Gardner who also accompanies us on the piano. We perform at Hospiscare events, fundraisers, and collections and will consider requests to sing at non-Hospiscare events for a donation to the charity. The choir makes regular donations to support Hospiscare’s work in Exeter, Mid and East Devon.</p>
+<p>We do not ask prospective members to audition but it does help if you can read music or learn through listening or have previous experience of singing/being in a choir.</p>
+<p>We practise every Thursday in Exeter between <strong>5.45–7.15pm</strong> and current member's subscription is <strong>£5 per week</strong> paid termly by electronic bank transfer. There’s also free parking on site.</p>
+<p>If you are aged <strong>18+</strong> and would like to join us for a free taster session or for more information please contact us using the below email.</p>
+<img src="images/WordMindMap.png" alt="Word Mind Map" class="wordmindmap">
+<section class="contact-box">
+<h3>🎄 Contact 🎄</h3>
+<p>For information about joining us please email:</p>
+<p><a href="mailto:exeter.hospiscare.choir@gmail.com">exeter.hospiscare.choir@gmail.com</a></p>
+<p><a href="dev/dev.html" target="_blank" rel="noopener noreferrer">WebDev</a></p>
+<p>🎁 ❄️ 🎁</p>
+</section>
+</main>
+<script>
+const snowContainer = document.getElementById('snowflakes');
+const snowSymbols = ['❄','❅','❆'];
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  for (let i=0; i<30; i++) {
+    const flake=document.createElement('span');
+    flake.className='snowflake';
+    flake.textContent=snowSymbols[Math.floor(Math.random()*snowSymbols.length)];
+    flake.style.left=Math.random()*100+'%';
+    flake.style.fontSize=(Math.random()*12+10)+'px';
+    flake.style.animationDuration=(Math.random()*10+10)+'s';
+    flake.style.animationDelay=(-Math.random()*20)+'s';
+    flake.style.opacity=(Math.random()*.5+.3).toString();
+    snowContainer.appendChild(flake);
   }
 }
-
-/* =========================
-   FALLING SNOW
-========================= */
-
-.snowflakes {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  overflow: hidden;
-  z-index: 5;
-}
-
-.snowflake {
-  position: absolute;
-  top: -10%;
-  color: white;
-  opacity: 0.75;
-  font-size: 18px;
-  animation: snowfall linear infinite;
-}
-
-@keyframes snowfall {
-  0% {
-    transform: translate3d(0, -10vh, 0);
-  }
-  100% {
-    transform: translate3d(30px, 110vh, 0);
-  }
-}
-
-/* =========================
-   MOBILE STYLING
-========================= */
-
-@media (max-width: 600px) {
-  h1 {
-    font-size: 2.5rem;
-  }
-
-  h2 {
-    font-size: 1.6rem;
-  }
-
-  .container {
+</script>
+</body>
+</html>
